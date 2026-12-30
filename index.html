@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hanen Maher Albeek — DevOps &amp; Cloud Engineer</title>
+<meta name="description" content="Hanen Maher Albeek — DevOps & Cloud Engineer. CI/CD, AWS, Kubernetes, Terraform, observability and secure delivery.">
+<link rel="canonical" href="https://albeekcoder.github.io/hanen-maher-albeek/">
+<meta property="og:title" content="Hanen Maher Albeek — DevOps & Cloud Engineer">
+<meta property="og:description" content="Infrastructure automation, CI/CD, Kubernetes and observability. Portfolio labs and services.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://albeekcoder.github.io/hanen-maher-albeek/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Hanen Maher Albeek","alternateName":"حنين ماهر البيك","jobTitle":"DevOps & Cloud Engineer","knowsAbout":["Linux","Docker","GitHub Actions","AWS","Kubernetes","Jenkins","Microsoft Azure","Python","Terraform","Ansible","Prometheus","Grafana"],"url":"https://albeekcoder.github.io/hanen-maher-albeek/"}</script>
+<style>
+:root{--bg:#05070f;--line:rgba(255,255,255,.09);--ink:#e8eefc;--muted:#8fa0c4;--em:#10e6a0;--cy:#22d3ee}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:radial-gradient(1200px 600px at 80% -10%,rgba(34,211,238,.18),transparent),radial-gradient(900px 500px at 0% 10%,rgba(16,230,160,.14),transparent),var(--bg);color:var(--ink);line-height:1.65}
+a{color:var(--cy);text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(5,7,15,.72);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;height:64px}
+.logo{font-weight:800;letter-spacing:-.02em;font-size:15px}
+.logo span{background:linear-gradient(135deg,var(--em),var(--cy));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{margin-inline-start:auto;display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:var(--muted);font-size:13.5px}
+nav a:hover{color:var(--ink)}
+.lang{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:6px 12px;font-size:12.5px;cursor:pointer}
+.hero{padding:88px 0 60px}
+.badge{display:inline-flex;gap:8px;align-items:center;font-size:12px;color:var(--em);border:1px solid rgba(16,230,160,.35);background:rgba(16,230,160,.08);padding:5px 12px;border-radius:999px}
+h1{font-size:clamp(30px,5vw,54px);line-height:1.1;letter-spacing:-.03em;margin:18px 0 12px}
+h1 em{font-style:normal;background:linear-gradient(120deg,var(--em),var(--cy));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);max-width:640px;font-size:17px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{padding:12px 20px;border-radius:12px;font-weight:600;font-size:14px}
+.p{background:linear-gradient(135deg,var(--em),var(--cy));color:#04121a}
+.g{border:1px solid var(--line);color:var(--ink)}
+h2{font-size:clamp(20px,3vw,30px);letter-spacing:-.02em;margin:0 0 8px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.sub{color:var(--muted);max-width:680px;margin:0 0 26px}
+.grid{display:grid;gap:14px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{background:rgba(19,27,48,.72);border:1px solid var(--line);border-radius:18px;padding:18px;backdrop-filter:blur(8px);transition:.25s}
+.card:hover{transform:translateY(-3px);border-color:rgba(34,211,238,.35)}
+.card h3{margin:0 0 6px;font-size:16px}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.tag{display:inline-block;font-size:11.5px;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin:8px 6px 0 0}
+.stack{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.stack span{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;padding:6px 11px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.diagram{margin-top:34px;border:1px solid var(--line);border-radius:20px;background:rgba(10,16,32,.7);padding:18px}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;font-family:ui-monospace,monospace;font-size:12.5px;color:var(--muted)}
+.node{padding:9px 13px;border-radius:12px;border:1px solid rgba(34,211,238,.3);background:rgba(34,211,238,.07);color:var(--ink)}
+.arrow{color:var(--em);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.reveal{opacity:0;transform:translateY(14px);transition:.6s cubic-bezier(.22,.61,.36,1)}
+.reveal.in{opacity:1;transform:none}
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:7px 0;border-bottom:1px dashed var(--line);color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:13px}
+.note{font-size:12.5px;color:var(--muted);opacity:.85;margin-top:10px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="logo">HANEN <span>DEVOPS 2027</span></div>
+  <nav id="nav">
+    <a href="#about" data-i="nav_about">About</a>
+    <a href="#services" data-i="nav_services">Services</a>
+    <a href="#projects" data-i="nav_projects">Projects</a>
+    <a href="#knowledge" data-i="nav_know">Knowledge</a>
+    <a href="#contact" data-i="nav_contact">Contact</a>
+  </nav>
+  <button class="lang" id="lang">العربية</button>
+</div></header>
+
+<main id="main">
+<div class="wrap hero">
+  <span class="badge">● <span data-i="badge">DevOps &amp; Cloud Engineer</span></span>
+  <h1><span data-i="h1a">Hanen Maher Albeek</span><br><em data-i="h1b">Infrastructure that ships itself.</em></h1>
+  <p class="lead" data-i="lead">CI/CD pipelines, AWS and Azure infrastructure, Kubernetes platforms, Terraform modules, Ansible automation and observability — engineered to be reproducible, secure and cost-aware.</p>
+  <div class="cta">
+    <a class="btn p" href="#contact" data-i="cta1">Start a project</a>
+    <a class="btn g" href="#projects" data-i="cta2">See portfolio labs</a>
+  </div>
+  <div class="stack" id="stack"></div>
+  <div class="diagram reveal">
+    <div class="flow">
+      <span class="node">GitHub</span><span class="arrow">→</span>
+      <span class="node">Actions CI</span><span class="arrow">→</span>
+      <span class="node">Docker build</span><span class="arrow">→</span>
+      <span class="node">ECR</span><span class="arrow">→</span>
+      <span class="node">ECS / Kubernetes</span><span class="arrow">→</span>
+      <span class="node">Prometheus · Grafana</span>
+    </div>
+    <p class="note" data-i="dnote">Reference delivery pipeline used across the portfolio labs.</p>
+  </div>
+</div>
+
+<div class="wrap"><section id="about" class="reveal">
+  <h2 data-i="about_h">About</h2>
+  <p class="sub" data-i="about_p1">DevOps and cloud engineer working across the delivery lifecycle: source control, automated testing, container builds, infrastructure as code, deployment, and monitoring.</p>
+  <div class="grid g3">
+    <div class="card"><h3 data-i="about_c1t">What I do</h3><p data-i="about_c1p">Design and automate pipelines, provision cloud infrastructure as code, containerise applications and run them on Kubernetes or ECS.</p></div>
+    <div class="card"><h3 data-i="about_c2t">How I work</h3><p data-i="about_c2p">Small reproducible changes, everything in version control, least-privilege access, and a health check for every deployment.</p></div>
+    <div class="card"><h3 data-i="about_c3t">What you get</h3><p data-i="about_c3p">Documented pipelines, reusable Terraform modules, dashboards and alerts, plus runbooks your team can actually follow.</p></div>
+  </div>
+  <p class="note" data-i="about_note">Skills listed are self-declared. Portfolio labs are demonstration projects, not client work.</p>
+</section></div>
+
+<div class="wrap"><section id="services" class="reveal">
+  <h2 data-i="srv_h">Services</h2>
+  <p class="sub" data-i="srv_p">Fifteen service lines. Pricing is indicative — every engagement starts with a scoped quote.</p>
+  <div class="grid g3" id="services-grid"></div>
+</section></div>
+
+<div class="wrap"><section id="projects" class="reveal">
+  <h2 data-i="prj_h">Portfolio Labs</h2>
+  <p class="sub" data-i="prj_p">Six demonstration projects with real code, container builds, pipelines and infrastructure definitions.</p>
+  <div class="grid g2" id="projects-grid"></div>
+</section></div>
+
+<div class="wrap"><section id="knowledge" class="reveal">
+  <h2 data-i="kn_h">Knowledge hub</h2>
+  <p class="sub" data-i="kn_p">20 original tutorials and three learning paths — from Linux basics to SLO-driven reliability.</p>
+  <ul class="clean" id="articles-list"></ul>
+  <p class="note" data-i="kn_note">Full texts live in the repository under content/articles (English) and content/ar (Arabic editions).</p>
+</section></div>
+
+<div class="wrap"><section id="contact" class="reveal">
+  <h2 data-i="ct_h">Contact</h2>
+  <p class="sub" data-i="ct_p">Tell me what you are building and where it hurts — pipeline, infrastructure, cost or reliability. I reply with a scoped plan and quote.</p>
+  <div class="cta"><a class="btn p" href="mailto:REPLACE_WITH_REAL_EMAIL" data-i="ct_btn">Email me</a></div>
+  <p class="note">REPLACE_WITH_REAL_EMAIL</p>
+</section></div>
+</main>
+
+<footer><div class="wrap" data-i="footer">© 2026 Hanen Maher Albeek · HANEN DEVOPS 2027 · Demonstration content, no fabricated client history.</div></footer>
+
+<script>
+const I18N={
+ en:{nav_about:"About",nav_services:"Services",nav_projects:"Projects",nav_know:"Knowledge",nav_contact:"Contact",badge:"DevOps & Cloud Engineer",h1a:"Hanen Maher Albeek",h1b:"Infrastructure that ships itself.",lead:"CI/CD pipelines, AWS and Azure infrastructure, Kubernetes platforms, Terraform modules, Ansible automation and observability — engineered to be reproducible, secure and cost-aware.",cta1:"Start a project",cta2:"See portfolio labs",dnote:"Reference delivery pipeline used across the portfolio labs.",about_h:"About",about_p1:"DevOps and cloud engineer working across the delivery lifecycle: source control, automated testing, container builds, infrastructure as code, deployment, and monitoring.",about_c1t:"What I do",about_c1p:"Design and automate pipelines, provision cloud infrastructure as code, containerise applications and run them on Kubernetes or ECS.",about_c2t:"How I work",about_c2p:"Small reproducible changes, everything in version control, least-privilege access, and a health check for every deployment.",about_c3t:"What you get",about_c3p:"Documented pipelines, reusable Terraform modules, dashboards and alerts, plus runbooks your team can actually follow.",about_note:"Skills listed are self-declared. Portfolio labs are demonstration projects, not client work.",srv_h:"Services",srv_p:"Fifteen service lines. Pricing is indicative — every engagement starts with a scoped quote.",prj_h:"Portfolio Labs",prj_p:"Six demonstration projects with real code, container builds, pipelines and infrastructure definitions.",kn_h:"Knowledge hub",kn_p:"20 original tutorials and three learning paths — from Linux basics to SLO-driven reliability.",kn_note:"Full texts live in the repository under content/articles (English) and content/ar (Arabic editions).",ct_h:"Contact",ct_p:"Tell me what you are building and where it hurts — pipeline, infrastructure, cost or reliability. I reply with a scoped plan and quote.",ct_btn:"Email me",footer:"© 2026 Hanen Maher Albeek · HANEN DEVOPS 2027 · Demonstration content, no fabricated client history."},
+ ar:{nav_about:"من أنا",nav_services:"الخدمات",nav_projects:"المشاريع",nav_know:"المعرفة",nav_contact:"تواصل",badge:"مهندس DevOps وسحابة",h1a:"حنين ماهر البيك",h1b:"بنية تحتية تنشر نفسها.",lead:"خطوط CI/CD، بنية سحابية على AWS وAzure، منصات Kubernetes، وحدات Terraform، أتمتة Ansible، ومراقبة كاملة — قابلة للتكرار وآمنة وواعية للتكلفة.",cta1:"ابدأ مشروعًا",cta2:"شاهد المختبرات",dnote:"خط التسليم المرجعي المستخدم في مشاريع المختبر.",about_h:"من أنا",about_p1:"مهندس DevOps وسحابة يعمل على دورة التسليم كاملة: إدارة الكود، الاختبارات الآلية، بناء الحاويات، البنية ككود، النشر، والمراقبة.",about_c1t:"ماذا أفعل",about_c1p:"أصمم وأؤتمت خطوط التسليم، وأنشئ البنية السحابية ككود، وأحوّل التطبيقات إلى حاويات وأشغّلها على Kubernetes أو ECS.",about_c2t:"كيف أعمل",about_c2p:"تغييرات صغيرة قابلة للتكرار، كل شيء تحت إدارة الإصدارات، أقل صلاحية ممكنة، وفحص صحة لكل عملية نشر.",about_c3t:"ما تحصل عليه",about_c3p:"خطوط موثقة، وحدات Terraform قابلة لإعادة الاستخدام، لوحات وتنبيهات، وأدلة تشغيل يفهمها فريقك.",about_note:"المهارات معلنة ذاتيًا. مشاريع المختبر عرض توضيحي وليست أعمال عملاء.",srv_h:"الخدمات",srv_p:"خمس عشرة خدمة، والأسعار استرشادية — كل عمل يبدأ بعرض نطاق وسعر.",prj_h:"مشاريع المختبر",prj_p:"ستة مشاريع عرض لكود حقيقي وبناء حاويات وخطوط تسليم وبنية تحتية معرّفة بالكود.",kn_h:"مكتبة المعرفة",kn_p:"عشرون شرحًا أصليًا وثلاثة مسارات تعلّم — من أساسيات لينكس إلى الاعتمادية القائمة على SLO.",kn_note:"النصوص الكاملة في المستودع تحت content/articles إنجليزيًا وcontent/ar بالعربية.",ct_h:"تواصل معي",ct_p:"احكي لي ما تبنيه وأين الألم: خط التسليم، البنية، التكلفة أو الاعتمادية. أرد بخطة ونطاق وسعر.",ct_btn:"راسلني",footer:"© 2026 حنين ماهر البيك · HANEN DEVOPS 2027 · محتوى توضيحي بلا ادعاءات عملاء."}
+};
+const SVC=[
+ ["CI/CD Automation","Pipelines that build, test, scan and deploy on every merge.","GitHub Actions · Jenkins"],
+ ["Cloud Infrastructure (AWS)","VPC, ECS/ECR, IAM with OIDC, ALB, CloudWatch — as Terraform modules.","Terraform · AWS"],
+ ["Azure Infrastructure","AKS clusters, App Service apps, identity and networking.","Azure · AKS"],
+ ["Docker & Containerisation","Multi-stage, non-root images and compose stacks with health checks.","Docker"],
+ ["Kubernetes Platform","Manifests or Helm: probes, HPA, ingress, secrets and RBAC.","Kubernetes"],
+ ["Infrastructure as Code","Modules, remote state and environments you can rebuild in minutes.","Terraform"],
+ ["Configuration Automation","Ansible roles for provisioning and hardening without drift.","Ansible"],
+ ["Jenkins Engineering","Declarative pipelines, shared libraries and agent pools.","Jenkins"],
+ ["Deployment Automation","Blue/green and rolling releases with automatic rollback.","CI/CD"],
+ ["Observability","Prometheus, Grafana, Alertmanager — metrics, dashboards and alerts.","Prometheus · Grafana"],
+ ["Monitoring & SRE","SLIs, SLOs and error-budget alerts instead of noisy thresholds.","SRE"],
+ ["Cloud Security","Least-privilege IAM, secret handling, segmentation and audit trails.","AWS · Azure"],
+ ["DevSecOps","Secret, dependency, image and IaC scanning in the pipeline.","Trivy · Gitleaks"],
+ ["Cost & Architecture Review","Find the spend and the single points of failure, then fix them.","Advisory"],
+ ["Platform Enablement","Templates, runbooks and workshops so your team ships safely.","Training"]
+];
+const PRJ=[
+ ["Enterprise CI/CD Automation Platform","Matrix CI, security gates, image build, ECR push and environment approvals via OIDC."],
+ ["AWS Cloud Infrastructure with Terraform","VPC, subnets, ECS Fargate, ECR, ALB and IAM built from reusable modules."],
+ ["Production-Style Kubernetes Platform","Deployments with probes, HPA, ingress and TLS, RBAC and secrets."],
+ ["Dockerized Application Deployment","Multi-stage Dockerfile, non-root runtime and compose stack with health checks."],
+ ["Observability Platform","Prometheus scrape config, recording rules, Grafana dashboards and alert routing."],
+ ["DevSecOps Pipeline","Gitleaks, Trivy image and IaC scanning with SARIF output and quality gates."]
+];
+const ART=["Linux for DevOps: the commands you actually use every day","Docker multi-stage builds that keep images small","From Docker Compose to a production stack","GitHub Actions CI/CD with OIDC to AWS ECR","Jenkins declarative pipelines in depth","Terraform modules for an AWS VPC","Terraform state, backends and drift","Kubernetes probes, HPA and rollout strategy","Kubernetes ingress, TLS and secrets","Kubernetes RBAC and namespace isolation","Ansible playbook for server hardening","AWS IAM least privilege in practice","Deploying to ECS Fargate step by step","Azure AKS essentials for DevOps","Prometheus metrics and recording rules","Grafana dashboards for SLOs","Alertmanager routing without alert fatigue","DevSecOps: Trivy and image scanning in CI","SRE: SLIs, SLOs and error budgets","Python automation with boto3"];
+let lang=localStorage.getItem('hdev_lang')||'en';
+function apply(){
+  document.documentElement.lang=lang; document.documentElement.dir=(lang==='ar')?'rtl':'ltr';
+  document.title=(lang==='ar')?'حنين ماهر البيك — مهندس DevOps وسحابة':'Hanen Maher Albeek — DevOps & Cloud Engineer';
+  document.querySelectorAll('[data-i]').forEach(el=>{const k=el.dataset.i; if(I18N[lang][k]) el.textContent=I18N[lang][k];});
+  document.getElementById('lang').textContent=(lang==='ar')?'English':'العربية';
+  document.getElementById('stack').innerHTML=['Linux','Docker','GitHub Actions','AWS','Kubernetes','Jenkins','Azure','Python','Terraform','Ansible','Prometheus','Grafana'].map(t=>'<span>'+t+'</span>').join('');
+  document.getElementById('services-grid').innerHTML=SVC.map(s=>'<div class="card"><h3>'+s[0]+'</h3><p>'+s[1]+'</p><span class="tag">'+s[2]+'</span></div>').join('');
+  document.getElementById('projects-grid').innerHTML=PRJ.map(p=>'<div class="card"><h3>'+p[0]+'</h3><p>'+p[1]+'</p><span class="tag">Demo</span></div>').join('');
+  document.getElementById('articles-list').innerHTML=ART.map(a=>'<li>'+a+'</li>').join('');
+  localStorage.setItem('hdev_lang',lang);
+}
+document.getElementById('lang').addEventListener('click',()=>{lang=(lang==='ar')?'en':'ar';apply();});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+apply();
+</script>
+</body>
+</html>
